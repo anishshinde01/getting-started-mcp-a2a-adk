@@ -1,0 +1,45 @@
+$ a2a send -a http://localhost:8082   "I'm planning a trip to London. What is the weather like and 
+how much is 200 EUR in GBP?"
+
+Task:     8b22400e-a3aa-47bf-9088-9284280ade3e
+Context:  463394c9-45ba-40e4-b860-01675c767eb0
+Status:   completed (2026-12-05T10:56:42Z)
+Artifacts:
+  [ada92168-5e4b-4de8-a161-c4e75884f97a] Here is the information for your upcoming trip to London:
+
+### ⛅ London Weather Update
+* **Condition:** Mist
+* **Temperature:** 8°C (46°F)
+* **Humidity:** 95%
+* **Wind Speed:** 5 km/h
+* **Tip:** It's damp and chilly, so bring a warm jacket, layers, and comfortable water-resistant footwear.
+
+---
+
+### 💱 Currency Conversion
+* **200 EUR** is approximately **£166.83 GBP** (at an exchange rate of ~0.8341 GBP per EUR).
+
+Have a wonderful trip to London! Let me know if you need recommendations on sights to see, places to eat, or transportation tips.
+History:
+  [user] I'm planning a trip to London. What is the weather like and how much is 200 EUR in GBP?
+  [agent] {"args":{"request":"What is the current weather and forecast in London?"},"id":"call_4584817787170029182","name":"weather_agent"} {"args":{"request":"Convert 200 EUR to G
+BP"},"id":"call_4584817787170028309","name":"currency_agent"}
+  [agent] {"id":"call_4584817787170029182","name":"weather_agent","response":{"result":"Here is the current weather update for **London**:\n\n* **Condition:** Mist\n* **Temperature
+:** 8°C (46°F)\n* **Humidity:** 95%\n* **Wind Speed:** 5 km/h\n\n**Travel \u0026 Packing Tip:** It is damp and chilly with misty conditions. A warm jacket or coat, layered clothing
+, and water-resistant footwear will keep you comfortable."}} {"id":"call_4584817787170028309","name":"currency_agent","response":{"result":"200 EUR is approximately **166.83 GBP** 
+(at an exchange rate of 1 EUR = 0.83413 GBP)."}}
+  [agent] Here is the information for your upcoming trip to London:
+
+### ⛅ London Weather Update
+* **Condition:** Mist
+* **Temperature:** 8°C (46°F)
+* **Humidity:** 95%
+* **Wind Speed:** 5 km/h
+* **Tip:** It's damp and chilly, so bring a warm jacket, layers, and comfortable water-resistant footwear.
+
+---
+
+### 💱 Currency Conversion
+* **200 EUR** is approximately **£166.83 GBP** (at an exchange rate of ~0.8341 GBP per EUR).
+
+Have a wonderful trip to London! Let me know if you need recommendations on sights to see, places to eat, or transportation tips.
