@@ -1,3 +1,35 @@
+## Google DevFest Munich 2026 - Hands-on Workshop
+
+Completed the Google Codelab on MCP, A2A and ADK at Google DevFest Munich on December 5, 2026.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-DevFest_Post-0077B5?logo=linkedin)](https://lnkd.in/p/eex8nqNP)
+
+### Successful Execution
+
+**User query:**
+> I'm planning a trip to London. What is the weather like and how much is 200 EUR in GBP?
+
+The orchestrating agent delegated the request to two specialist agents:
+
+- **Weather Agent:** Retrieved weather conditions for London (8°C, mist).
+- **Currency Agent:** Converted 200 EUR to 166.83 GBP.
+
+The orchestrator successfully aggregated both responses into a single answer.
+
+**Execution status:** Completed successfully.
+
+### Technologies Explored
+
+- Google Agent Development Kit (ADK)
+- Agent2Agent Protocol (A2A)
+- Model Context Protocol (MCP)
+- Google Cloud
+
+### Attribution
+
+Based on the [original Google Codelab](https://codelabs.developers.google.com/getting-started-mcp-a2a-adk).
+
+# Original Project Documentation
+
 # Getting Started with MCP & A2A with ADK
 
 [![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://www.python.org/)
