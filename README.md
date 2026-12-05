@@ -17,6 +17,8 @@ The orchestrator successfully aggregated both responses into a single answer.
 
 **Execution status:** Completed successfully.
 
+The complete execution log, including agent delegation and individual agent responses, can be found [here](london-query.txt) in `london-query.txt`.
+
 ### Technologies Explored
 
 - Google Agent Development Kit (ADK)
